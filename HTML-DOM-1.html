@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios JavaScript DOM</title>
+    <style>
+        .resaltado {
+            color: blue;
+            font-weight: bold;
+        }
+        .fondo-verde {
+            background-color: lightgreen;
+        }
+        .fondo-rojo {
+            background-color: lightcoral;
+        }
+  </style>
+</head>
+<body>
+
+    <h1>Ejercicios del DOM en JavaScript</h1>
+
+    <h2>Ejercicio 1: Cuadrado</h2>
+    <input type="number" id="num1" value=" " placeholder="Ingresa un número">
+    <button onclick="ejercicio1()">Calcular</button>
+    <p id="resultado1"></p>
+
+    <h2>Ejercicio 2: Convertir texto y mostrarlo</h2>
+   <input type="text" id="t" placeholder="Ingresa texto aquí">
+    <button onclick="c()">Convertir</button>
+    <div id="r2"></div>
+
+   <h2>Ejercicio 3: Filtrar números pares</h2>        
+    <input type="text" id="a" value="">
+    <button onclick="l()">F</button>
+    <div id="r3"></div>
+
+    <h2>Ejercicio 4: Verificar subcadena y cambiar color</h2>
+    <p>Texto: <input type="text" id="texto4" value=" "></p>
+    <p>Palabra a buscar: <input type="text" id="palabra4" value=" "></p>
+    <div id="resultado4"></div>
+    <button onclick="ejercicio4()">Verificar</button>
+
+
+    <h2>Ejercicio 5: Unir cadenas y agregar clase</h2>
+    <p>Cadena 1: <input type="text" id="cadena5_1" value=" "></p>
+    <p>Cadena 2: <input type="text" id="cadena5_2" value=" "></p>
+    <button onclick="ejercicio5()">Unir</button>
+    <p id="resultado5"></p>
+
+
+    <h2>Ejercicio 6: Sumar array y mostrarlo en el DOM</h2>
+    <input type="text" id="input6" value=" ">
+    <div id="resultado6"></div>
+    <button onclick="ejercicio6()">Sumar</button>
+
+
+    <h2>Ejercicio 7: Filtrar + mayúsculas + crear elementos</h2>
+    <p><input type="text" id="input7" value=" "></p>
+    <div id="resultado7"></div>
+    <button onclick="ejercicio7()">Filtrar</button>
+
+
+    <h2>Ejercicio 8: Contar vocales y cambiar tamaño</h2>
+    <p>Texto: <input type="text" id="input8" value=" "></p>
+    <p id="resultado8">Contaremos las vocales de esta frase</p>
+    <button onclick="ejercicio8()">Contar</button>
+
+
+    <h2>Ejercicio 9: Reemplazar palabra y mostrar resultado</h2>
+    <p>Texto: <input type="text" id="texto9" value=" "></p>
+    <p>Buscar: <input type="text" id="buscar9" value=" "></p>
+    <p>Reemplazar por: <input type="text" id="reemplazar9" value=" "></p>
+    <div id="contenedor9"></div>
+    <button onclick="ejercicio9()">Reemplazar</button>
+
+    <h2>Ejercicio 10: Ordenar, unir y alternar clase</h2>
+    <p>Ingresa elementos separados por comas</p>
+    <input type="text" id="input10" value=" ">
+    <div id="resultado10"></div>
+   <button onclick="ejercicio10()">Ordenar y Unir</button>
+
+    <script src="JS-DOM-2.js"></script>
+</body>
+</html>

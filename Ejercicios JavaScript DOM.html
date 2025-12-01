@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<!-- saved from url=(0051)file:///C:/Users/Alumnos/Desktop/JS/HTML-DOM-1.html -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicios JavaScript DOM</title>
+    <style>
+        .resaltado {
+            color: blue;
+            font-weight: bold;
+        }
+        .fondo-verde {
+            background-color: lightgreen;
+        }
+        .fondo-rojo {
+            background-color: lightcoral;
+        }
+        /* Estilos para Ejercicio 8 */
+        #resultado8 {
+            font-size: 16px; /* Tamaño inicial */
+        }
+        /* Estilos para Ejercicio 10 */
+        .alternar-clase {
+            border: 2px solid purple;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Ejercicios de Manipulación del DOM en JavaScript</h1>
+
+    <h2>Ejercicio 1: Cuadrado</h2>
+    <input type="number" id="num1" value="5">
+    <button onclick="ejercicio1()">Calcular</button>
+    <p id="resultado1">El cuadrado de 5 es: 25</p>
+
+    ---
+
+    <h2>Ejercicio 2: Convertir texto y mostrarlo</h2>
+    <div id="resultado2"><h1>Título de prueba</h1><p>Esto es un párrafo con <strong>negrita</strong>.</p></div>
+
+    ---
+
+    <h2>Ejercicio 3: Filtrar números y crear elementos en el DOM</h2>
+    <button onclick="ejercicio3()">Filtrar</button>
+    <div id="resultado3">Números originales: [10, 5, 22, 7, 30, 1]<p>Números filtrados (&gt;10): [22, 30]</p></div>
+
+    ---
+
+    <h2>Ejercicio 4: Verificar subcadena y cambiar color</h2>
+    <div id="resultado4" class="fondo-verde">Verificar si 'gato' está en 'El perro y el gato juegan'. -&gt; ¡Sí, está!</div>
+    <button onclick="ejercicio4()">Verificar</button>
+
+    ---
+
+    <h2>Ejercicio 5: Unir cadenas y agregar clase</h2>
+    <button onclick="ejercicio5()">Unir</button>
+    <p id="resultado5"></p>
+
+    ---
+
+    <h2>Ejercicio 6: Sumar array y mostrarlo en el DOM</h2>
+    <div id="resultado6"></div>
+    <button onclick="ejercicio6()">Sumar</button>
+
+    ---
+
+    <h2>Ejercicio 7: Filtrar + mayúsculas + crear elementos</h2>
+    <div id="resultado7"></div>
+    <button onclick="ejercicio7()">Ejecutar</button>
+
+    ---
+
+    <h2>Ejercicio 8: Contar vocales y cambiar tamaño</h2>
+    <p id="resultado8">Contaremos las vocales de esta frase.</p>
+    <button onclick="ejercicio8()">Contar</button>
+
+    ---
+
+    <h2>Ejercicio 9: Reemplazar palabra y mostrar resultado</h2>
+    <div id="contenedor9"></div>
+    <button onclick="ejercicio9()">Reemplazar</button>
+
+    ---
+
+    <h2>Ejercicio 10: Ordenar, unir y alternar clase</h2>
+    <div id="resultado10"></div>
+    <button onclick="ejercicio10()">Ordenar y Unir</button>
+
+    <script src="./Ejercicios JavaScript DOM_files/JS-DOM-2.js"></script>
+
+</body></html>
